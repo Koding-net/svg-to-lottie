@@ -1,9 +1,9 @@
-# @kodeking/svg-to-lottie
+# @koding-net/svg-to-lottie
 
 > Wrap an SVG file as a Lottie JSON animation — **browser only, no server required**
 
-[![npm](https://img.shields.io/npm/v/@kodeking/svg-to-lottie)](https://www.npmjs.com/package/@kodeking/svg-to-lottie)
-[![license](https://img.shields.io/npm/l/@kodeking/svg-to-lottie)](LICENSE)
+[![npm](https://img.shields.io/npm/v/@koding-net/svg-to-lottie)](https://www.npmjs.com/package/@koding-net/svg-to-lottie)
+[![license](https://img.shields.io/npm/l/@koding-net/svg-to-lottie)](LICENSE)
 
 Convert any SVG into a Lottie-compatible JSON file instantly in the browser. The SVG is embedded as a base64 image layer — full transparency preserved, works with every Lottie player. Try it live at [iconking.net/tools/svg-to-lottie](https://iconking.net/tools/svg-to-lottie).
 
@@ -12,9 +12,9 @@ Convert any SVG into a Lottie-compatible JSON file instantly in the browser. The
 ## Install
 
 ```bash
-npm install @kodeking/svg-to-lottie
+npm install @koding-net/svg-to-lottie
 # or
-pnpm add @kodeking/svg-to-lottie
+pnpm add @koding-net/svg-to-lottie
 ```
 
 No peer dependencies — zero runtime dependencies.
@@ -26,7 +26,7 @@ No peer dependencies — zero runtime dependencies.
 ### From a fetched SVG
 
 ```ts
-import { wrapSvgAsLottie, downloadLottie } from '@kodeking/svg-to-lottie';
+import { wrapSvgAsLottie, downloadLottie } from '@koding-net/svg-to-lottie';
 
 const svgText = await fetch('/icon.svg').then(r => r.text());
 const lottieJson = wrapSvgAsLottie(svgText);
@@ -41,7 +41,7 @@ downloadLottie(lottieJson, 'icon.json');
 ### From a file input
 
 ```ts
-import { readSvgFile, wrapSvgAsLottie, downloadLottie } from '@kodeking/svg-to-lottie';
+import { readSvgFile, wrapSvgAsLottie, downloadLottie } from '@koding-net/svg-to-lottie';
 
 const input = document.querySelector<HTMLInputElement>('input[type="file"]')!;
 input.addEventListener('change', async () => {
@@ -131,9 +131,9 @@ MIT © [KodeKing](https://github.com/Koding-net)
 
 | Package | Description |
 |---|---|
-| [@kodeking/lottie-to-svg](https://github.com/Koding-net/lottie-to-svg) | Extract SVG frames from a Lottie animation |
-| [@kodeking/lottie-to-dotlottie](https://github.com/Koding-net/lottie-to-dotlottie) | Convert Lottie JSON to .lottie binary format |
-| [@kodeking/lottie-to-gif](https://github.com/Koding-net/lottie-to-gif) | Render Lottie to animated GIF (Node.js) |
-| [@kodeking/lottie-to-mp4](https://github.com/Koding-net/lottie-to-mp4) | Render Lottie to MP4 video (Node.js) |
+| [@koding-net/lottie-to-svg](https://github.com/Koding-net/lottie-to-svg) | Extract SVG frames from a Lottie animation |
+| [@koding-net/lottie-to-dotlottie](https://github.com/Koding-net/lottie-to-dotlottie) | Convert Lottie JSON to .lottie binary format |
+| [@koding-net/lottie-to-gif](https://github.com/Koding-net/lottie-to-gif) | Render Lottie to animated GIF (Node.js) |
+| [@koding-net/lottie-to-mp4](https://github.com/Koding-net/lottie-to-mp4) | Render Lottie to MP4 video (Node.js) |
 
 See all tools at [github.com/Koding-net/lottie-tools](https://github.com/Koding-net/lottie-tools).

@@ -1,5 +1,5 @@
 /**
- * @kodeking/svg-to-lottie
+ * @koding-net/svg-to-lottie
  *
  * Wrap an SVG file as a Lottie JSON animation.
  * Runs entirely in the browser — no server required.
@@ -70,7 +70,7 @@ export function parseSvgDimensions(svgText: string): { width: number; height: nu
  *
  * @example
  * ```ts
- * import { wrapSvgAsLottie, downloadLottie } from '@kodeking/svg-to-lottie';
+ * import { wrapSvgAsLottie, downloadLottie } from '@koding-net/svg-to-lottie';
  *
  * const svgText = await fetch('/icon.svg').then(r => r.text());
  * const lottieJson = wrapSvgAsLottie(svgText);

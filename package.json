@@ -1,5 +1,5 @@
 {
-  "name": "@kodeking/svg-to-lottie",
+  "name": "@koding-net/svg-to-lottie",
   "version": "1.0.0",
   "description": "Wrap an SVG file as a Lottie JSON animation — browser only, no server required",
   "main": "dist/index.cjs",
@@ -24,7 +24,7 @@
     "animation",
     "converter",
     "lottiefiles",
-    "kodeking"
+    "koding-net"
   ],
   "author": "KodeKing <hello@kodeking.dev>",
   "license": "MIT",
