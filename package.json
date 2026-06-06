@@ -1,0 +1,42 @@
+{
+  "name": "@kodeking/svg-to-lottie",
+  "version": "1.0.0",
+  "description": "Wrap an SVG file as a Lottie JSON animation — browser only, no server required",
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": ["dist", "src"],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts",
+    "dev": "tsup src/index.ts --format esm,cjs --dts --watch"
+  },
+  "keywords": [
+    "svg",
+    "lottie",
+    "svg-to-lottie",
+    "animation",
+    "converter",
+    "lottiefiles",
+    "kodeking"
+  ],
+  "author": "KodeKing <hello@kodeking.dev>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kodeking/svg-to-lottie.git"
+  },
+  "homepage": "https://github.com/kodeking/svg-to-lottie#readme",
+  "bugs": { "url": "https://github.com/kodeking/svg-to-lottie/issues" },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  },
+  "sideEffects": false
+}
