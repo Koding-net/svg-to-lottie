@@ -30,10 +30,10 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/kodeking/svg-to-lottie.git"
+    "url": "https://github.com/Koding-net/svg-to-lottie.git"
   },
-  "homepage": "https://github.com/kodeking/svg-to-lottie#readme",
-  "bugs": { "url": "https://github.com/kodeking/svg-to-lottie/issues" },
+  "homepage": "https://github.com/Koding-net/svg-to-lottie#readme",
+  "bugs": { "url": "https://github.com/Koding-net/svg-to-lottie/issues" },
   "devDependencies": {
     "tsup": "^8.0.0",
     "typescript": "^5.0.0"
